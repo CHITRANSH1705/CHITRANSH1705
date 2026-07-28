@@ -9,7 +9,7 @@
 
 I'm a final-year B.Tech (Hons.) Computer Science student specializing in Cybersecurity at UPES
 Dehradun, working across AppSec, AI/LLM security, and memory forensics — currently splitting time
-between manual bug bounty work, ML-based ransomware detection research,and prep for security
+between manual bug bounty work, ML-based ransomware detection research, and prep for security
 engineering roles.
 
 ### 🚀 About Me
