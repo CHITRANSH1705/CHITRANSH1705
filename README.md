@@ -21,8 +21,6 @@ engineering roles.
 -  **Registered Copyright:** Biometric wristband authentication system (App No. LD-20260190722)
 - ![Profile views](https://komarev.com/ghpvc/?username=CHITRANSH1705&color=00FF41&style=for-the-badge&label=PROFILE+VIEWS)
   
-
-
 <img src="./assets/divider.svg" width="880">
 
 ### 🛠️ Tech Stack
