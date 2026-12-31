@@ -17,6 +17,7 @@ engineering roles.
 -  **Currently:** Co-authoring **FARM** — an IEEE paper on KNN-based ransomware detection via memory forensics
 -  **Working on:** Manual bug bounty hunting on HackerOne's **Eternal** program (Zomato / Blinkit / District)
 -  **Registered Copyright:** Biometric wristband authentication system (App No. LD-20260190722)
+-  -  **Certified:** ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-00FF41?style=flat-square&logo=comptia&logoColor=00FF41&labelColor=0d1117)
 - ![Profile views](https://komarev.com/ghpvc/?username=CHITRANSH1705&color=00FF41&style=for-the-badge&label=PROFILE+VIEWS)
   
 <img src="./assets/divider.svg" width="880">
